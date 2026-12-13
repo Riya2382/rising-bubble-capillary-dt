@@ -1,0 +1,13 @@
+# interview-prep and superseded material (kept locally only)
+archive/
+# Hysing et al. reference shapes: third-party data, download per contours_v2.py header
+hysing_ref/
+# python / OS clutter
+__pycache__/
+*.pyc
+*.log
+*_log.txt
+Zone.Identifier
+*:Zone.Identifier
+desktop.ini
+Thumbs.db
